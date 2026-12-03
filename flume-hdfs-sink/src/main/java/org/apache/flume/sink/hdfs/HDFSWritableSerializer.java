@@ -18,7 +18,7 @@ package org.apache.flume.sink.hdfs;
 
 import java.util.Collections;
 import org.apache.flume.Context;
-import org.apache.flume.Event;
+import org.apache.flume.event.Event;
 import org.apache.hadoop.io.BytesWritable;
 import org.apache.hadoop.io.LongWritable;
 

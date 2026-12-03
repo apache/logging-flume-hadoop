@@ -22,8 +22,8 @@ import com.google.common.collect.Lists;
 import java.util.Collections;
 import java.util.List;
 import org.apache.flume.Context;
-import org.apache.flume.Event;
 import org.apache.flume.conf.ComponentConfiguration;
+import org.apache.flume.event.Event;
 import org.apache.hadoop.hbase.client.Increment;
 import org.apache.hadoop.hbase.client.Row;
 

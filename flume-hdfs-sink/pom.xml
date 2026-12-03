@@ -39,23 +39,18 @@
 
     <dependency>
       <groupId>org.apache.flume</groupId>
-      <artifactId>flume-ng-sdk</artifactId>
+      <artifactId>flume-sdk</artifactId>
     </dependency>
 
     <dependency>
       <groupId>org.apache.flume</groupId>
-      <artifactId>flume-ng-configuration</artifactId>
-    </dependency>
-
-    <dependency>
-      <groupId>org.apache.flume</groupId>
-      <artifactId>flume-ng-core</artifactId>
+      <artifactId>flume-core</artifactId>
     </dependency>
 
     <!-- Avro serializer of Flume events, used by the tests -->
     <dependency>
       <groupId>org.apache.flume</groupId>
-      <artifactId>flume-rpc-avro</artifactId>
+      <artifactId>flume-avro-serializer</artifactId>
       <scope>test</scope>
     </dependency>
 

@@ -31,9 +31,9 @@ import org.apache.avro.file.DataFileWriter;
 import org.apache.avro.generic.GenericDatumWriter;
 import org.apache.avro.io.DatumWriter;
 import org.apache.flume.Context;
-import org.apache.flume.Event;
 import org.apache.flume.FlumeException;
 import org.apache.flume.conf.Configurable;
+import org.apache.flume.event.Event;
 import org.apache.flume.serialization.EventSerializer;
 import org.apache.hadoop.conf.Configuration;
 import org.apache.hadoop.fs.FSDataInputStream;
@@ -44,7 +44,7 @@ import org.slf4j.LoggerFactory;
 
 /**
  * <p>
- * This class serializes Flume {@linkplain org.apache.flume.Event events} into Avro data files. The
+ * This class serializes Flume {@linkplain org.apache.flume.event.Event events} into Avro data files. The
  * Flume event body is read as an Avro datum, and is then written to the
  * {@link org.apache.flume.serialization.EventSerializer}'s output stream in Avro data file format.
  * </p>
@@ -64,7 +64,7 @@ public class AvroEventSerializer implements EventSerializer, Configurable {
     public static final String AVRO_SCHEMA_LITERAL_HEADER = "flume.avro.schema.literal";
     public static final String AVRO_SCHEMA_URL_HEADER = "flume.avro.schema.url";
 
-    // Configuration keys shared with the Avro serializers of `flume-rpc-avro`
+    // Configuration keys shared with the Avro serializers of `flume-avro-serializer`
     public static final String SYNC_INTERVAL_BYTES = "syncIntervalBytes";
     public static final int DEFAULT_SYNC_INTERVAL_BYTES = 2048000; // 2MB
     public static final String COMPRESSION_CODEC = "compressionCodec";
