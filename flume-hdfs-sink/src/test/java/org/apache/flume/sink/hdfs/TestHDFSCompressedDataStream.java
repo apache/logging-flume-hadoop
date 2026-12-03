@@ -30,7 +30,7 @@ import org.apache.avro.generic.GenericDatumReader;
 import org.apache.avro.generic.GenericRecord;
 import org.apache.avro.io.DatumReader;
 import org.apache.flume.Context;
-import org.apache.flume.Event;
+import org.apache.flume.event.Event;
 import org.apache.flume.event.EventBuilder;
 import org.apache.hadoop.conf.Configuration;
 import org.apache.hadoop.fs.Path;
@@ -89,7 +89,7 @@ public class TestHDFSCompressedDataStream {
     @Test
     public void testGzipDurabilityWithSerializer() throws Exception {
         Context context = new Context();
-        context.put("serializer", "org.apache.flume.rpc.avro.serialization.FlumeEventAvroEventSerializer$Builder");
+        context.put("serializer", "org.apache.flume.serialization.avro.FlumeEventAvroEventSerializer$Builder");
 
         HDFSCompressedDataStream writer = new HDFSCompressedDataStream();
         writer.configure(context);

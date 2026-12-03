@@ -17,8 +17,8 @@
 package org.apache.flume.sink.kudu;
 
 import java.util.List;
-import org.apache.flume.Event;
 import org.apache.flume.conf.Configurable;
+import org.apache.flume.event.Event;
 import org.apache.kudu.client.KuduTable;
 import org.apache.kudu.client.Operation;
 

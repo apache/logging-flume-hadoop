@@ -17,7 +17,7 @@
 package org.apache.flume.sink.hdfs;
 
 import org.apache.flume.Context;
-import org.apache.flume.Event;
+import org.apache.flume.event.Event;
 
 public interface SequenceFileSerializer {
 

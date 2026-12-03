@@ -17,7 +17,7 @@
 package org.apache.flume.sink.hdfs;
 
 import java.io.IOException;
-import org.apache.flume.Event;
+import org.apache.flume.event.Event;
 
 public class HDFSBadDataStream extends HDFSDataStream {
     public class HDFSBadSeqWriter extends HDFSSequenceFile {

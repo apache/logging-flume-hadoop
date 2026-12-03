@@ -17,9 +17,9 @@
 package org.apache.flume.sink.hbase2;
 
 import java.util.List;
-import org.apache.flume.Event;
 import org.apache.flume.conf.Configurable;
 import org.apache.flume.conf.ConfigurableComponent;
+import org.apache.flume.event.Event;
 import org.apache.hadoop.hbase.client.Increment;
 import org.apache.hadoop.hbase.client.Row;
 

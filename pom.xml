@@ -58,6 +58,9 @@
     <!-- Dummy value; overwritten by CI at release time. Do not edit manually. -->
     <project.build.outputTimestamp>2026-01-01T00:00:00Z</project.build.outputTimestamp>
 
+    <!-- Version of the artifacts released from the `logging-flume-rpc` repository -->
+    <flume-rpc.version>2.0.0-SNAPSHOT</flume-rpc.version>
+
     <!-- Dependency versions -->
     <avro.version>1.11.5</avro.version>
     <commons-lang.version>2.6</commons-lang.version>
@@ -72,6 +75,12 @@
 
   <dependencyManagement>
     <dependencies>
+
+      <dependency>
+        <groupId>org.apache.flume</groupId>
+        <artifactId>flume-avro-serializer</artifactId>
+        <version>${flume-rpc.version}</version>
+      </dependency>
 
       <dependency>
         <groupId>org.apache.avro</groupId>

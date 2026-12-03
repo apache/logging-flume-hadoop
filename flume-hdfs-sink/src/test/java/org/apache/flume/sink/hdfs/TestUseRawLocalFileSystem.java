@@ -21,7 +21,7 @@ import com.google.common.io.Files;
 import java.io.File;
 import org.apache.commons.io.FileUtils;
 import org.apache.flume.Context;
-import org.apache.flume.Event;
+import org.apache.flume.event.Event;
 import org.apache.flume.event.EventBuilder;
 import org.apache.hadoop.conf.Configuration;
 import org.apache.hadoop.io.SequenceFile.CompressionType;

@@ -17,7 +17,7 @@
 package org.apache.flume.sink.hdfs;
 
 import java.io.IOException;
-import org.apache.flume.Event;
+import org.apache.flume.event.Event;
 import org.apache.hadoop.io.SequenceFile.CompressionType;
 import org.apache.hadoop.io.compress.CompressionCodec;
 

@@ -48,7 +48,6 @@ import org.apache.commons.lang.reflect.FieldUtils;
 import org.apache.flume.Channel;
 import org.apache.flume.Clock;
 import org.apache.flume.Context;
-import org.apache.flume.Event;
 import org.apache.flume.EventDeliveryException;
 import org.apache.flume.Sink.Status;
 import org.apache.flume.SystemClock;
@@ -56,6 +55,7 @@ import org.apache.flume.Transaction;
 import org.apache.flume.channel.BasicTransactionSemantics;
 import org.apache.flume.channel.MemoryChannel;
 import org.apache.flume.conf.Configurables;
+import org.apache.flume.event.Event;
 import org.apache.flume.event.EventBuilder;
 import org.apache.flume.event.SimpleEvent;
 import org.apache.flume.exception.ChannelException;
@@ -391,7 +391,7 @@ public class TestHDFSEventSink {
         context.put("hdfs.batchSize", String.valueOf(batchSize));
         context.put("hdfs.writeFormat", "Text");
         context.put("hdfs.fileType", "DataStream");
-        context.put("serializer", "org.apache.flume.rpc.avro.serialization.FlumeEventAvroEventSerializer$Builder");
+        context.put("serializer", "org.apache.flume.serialization.avro.FlumeEventAvroEventSerializer$Builder");
 
         Configurables.configure(sink, context);
 
